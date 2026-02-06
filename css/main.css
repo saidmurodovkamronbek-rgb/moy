@@ -1,0 +1,153 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+}
+
+/* HEADER start  */
+
+header {
+    background-color: #F3D7B7;
+}
+
+.container {
+    max-width: 1340px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.header-inner-right-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header-inner-right-list-item a {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    color: #333333;
+    text-transform: uppercase;
+}
+
+
+/* HEADER finish  */
+
+/* Coffe Start  */
+
+.coffee {
+    background-color: #F3D7B7;
+}
+
+
+.coffee-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.coffee-inner-left {
+    width: 464px;
+}
+
+.coffee-inner-left-title {
+    margin: 0 0 24px 0;
+    font-size: 64px;
+    font-weight: bold;
+}
+
+.coffee-inner-left-text {
+    margin: 0 0 34px 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+.coffee-inner-left-link {
+    padding: 16px 24px;
+    background-color: #0A775F;
+    border-radius: 100px;
+    text-decoration: none;
+    color: white;
+}
+
+.coffee-inner-right {
+    position: relative;
+}
+
+.coffe-inner-img2 {
+    position: absolute;
+    top: -70px;
+    left: -70px;
+}
+
+/* Coffe finish */
+
+.collection {
+    padding: 100px 0;
+    position: relative;
+}
+
+.collection  {
+    h2{
+    text-align: center;
+    margin-bottom: 80px;
+    letter-spacing: 2px;
+}
+}
+
+
+.collection-items {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+
+.item.right {
+    justify-content: flex-end;
+    text-align: right;
+}
+
+.item  {
+    img{
+    height: 200px;
+}
+}
+
+
+.text {
+    max-width: 320px;
+}
+
+.text  {
+    h3{
+    margin-bottom: 10px;
+}
+}
+
+.text  {
+    p{
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+}
